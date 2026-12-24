@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A0E0C" />
+      <stop offset="65%" stop-color="#120B0A" />
+      <stop offset="100%" stop-color="#3B0F0A" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#D9A032" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="8" y="51" width="48" height="3" rx="1.5" fill="#8E1B12" />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    fill="#D9A032"
+    font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"
+    font-size="27"
+    font-weight="800"
+    letter-spacing="-1.5"
+  >YP</text>
+</svg>

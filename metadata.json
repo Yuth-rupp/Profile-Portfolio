@@ -1,0 +1,8 @@
+{
+  "name": "You Phatyuth — Data Science & Full-Stack AI Portfolio",
+  "description": "Portfolio of You Phatyuth — Year 3 Data Science student in Phnom Penh building validated ML models, analytics platforms, and full-stack AI applications, featuring an interactive Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
